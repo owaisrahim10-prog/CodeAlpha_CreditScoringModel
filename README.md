@@ -1,0 +1,2 @@
+## Project Description
+This project builds a machine learning credit scoring model to assess an individual's creditworthiness and likelihood of financial distress based on historical financial data. It preprocesses raw credit features, engineers financial risk indicators (such as total past-due delinquencies, estimated debt load, and income per dependent), and compares **Logistic Regression**, **Decision Tree**, and **Random Forest** classifiers using **Precision**, **Recall**, **F1-Score**, and **ROC-AUC** alongside ROC curve visualizations.
